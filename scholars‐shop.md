@@ -1,0 +1,1 @@
+An app that connects students to sellers within a tertiary institution. 
